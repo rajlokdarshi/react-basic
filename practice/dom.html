@@ -1,0 +1,33 @@
+<html>
+    <body style="background-color: chocolate;">
+        <h1>counter value</h1>
+        <button onclick="myfun()" id="root">Add value</button>
+        <br>  <br>
+        <div>
+            <button onclick="myfun1()" id="root1">Remove value</button>
+        </div>
+        
+        <script>
+            
+            function myfun(){
+            let counter=7;
+         
+            const domButton = document.getElementById('root')
+            counter=counter+1;
+            console.log(counter);
+            domButton.innerHTML="Add value " + counter
+            }
+            function myfun1(){
+            let counter=7;
+         
+            const domButton = document.getElementById('root1')
+            counter=counter+1;
+            console.log(counter);
+            domButton.innerHTML="Remove value " + counter
+            }
+           
+
+        </script>
+    </body>
+    
+</html>
